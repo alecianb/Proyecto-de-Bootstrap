@@ -1,0 +1,103 @@
+
+/* ESTILOS GENERALES */
+body {
+    background-color: #faf6ef;
+    color: #30231f;
+    font-family: Georgia, serif;
+}
+
+/* PORTADA */
+.hero {
+    background-color: #30151d;
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: #762d3b;
+    border-color: #762d3b;
+}
+
+.btn-primary:hover {
+    background-color: #4c1b27;
+    border-color: #4c1b27;
+}
+
+/* TARJETAS */
+.card {
+    border: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* BARRA DE NAVEGACIÓN */
+.navbar-maison {
+  background-color: #29211f;
+  padding: 15px;
+}
+
+/* Nombre del restaurante */
+.navbar-maison .navbar-brand {
+  color: #e8c99b;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Enlaces */
+.navbar-maison .nav-link {
+  color: #f5eee6;
+  margin-right: 12px;
+}
+
+/* Efecto al pasar el cursor */
+.navbar-maison .nav-link:hover {
+  color: #e8c99b;
+}
+
+/* Enlace activo */
+.navbar-maison .nav-link.active {
+  color: #e8c99b;
+}
+
+/* Menú desplegable */
+.navbar-maison .dropdown-menu {
+  background-color: #29211f;
+  border: 1px solid #e8c99b;
+}
+
+.navbar-maison .dropdown-item {
+  color: #f5eee6;
+}
+
+.navbar-maison .dropdown-item:hover {
+  background-color: #e8c99b;
+  color: #29211f;
+}
+
+/* Buscador */
+.navbar-maison .form-control {
+  border-radius: 5px;
+}
+
+/* Botón del menú en celulares */
+.navbar-maison .navbar-toggler {
+  border-color: #e8c99b;
+}

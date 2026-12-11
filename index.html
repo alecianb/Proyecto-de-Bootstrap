@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison de Paris</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-maison">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#inicio">Maison de Paris</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Nuestro menú</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Más información
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#nosotros">Nosotros</a></li>
+                            <li><a class="dropdown-item" href="#contacto">Contacto</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#reservas">Reservas</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search"
+                        placeholder="Buscar platos" aria-label="Buscar">
+                    <button class="btn btn-outline-light" type="submit">
+                        Buscar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PORTADA -->
+    <header class="container-fluid hero text-center" id="inicio">
+        <div class="container">
+            <h1>Maison de Paris</h1>
+            <p>La auténtica experiencia de la gastronomía francesa.</p>
+            <a href="#menu" class="btn btn-primary">
+                Descubrir nuestros platos
+            </a>
+        </div>
+    </header>
+
+    <!-- MENÚ DE PLATOS -->
+    <section class="container py-5" id="menu">
+        <h2 class="text-center mb-4">Notre Menu</h2>
+        <div class="row g-4">
+
+            <!-- Plato 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+                        class="card-img-top" alt="Plato francés">
+                    <div class="card-body">
+                        <h5 class="card-title">Ratatouille</h5>
+                        <p class="card-text">
+                            Preparación tradicional francesa con verduras frescas.
+                        </p>
+                        <a href="#contacto" class="btn btn-primary">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plato 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=800"
+                        class="card-img-top" alt="Plato de carne">
+                    <div class="card-body">
+                        <h5 class="card-title">Boeuf Bourguignon</h5>
+                        <p class="card-text">
+                            Clásico guiso francés de carne y verduras.
+                        </p>
+                        <a href="#contacto" class="btn btn-primary">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plato 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800"
+                        class="card-img-top" alt="Postre">
+                    <div class="card-body">
+                        <h5 class="card-title">Crème Brûlée</h5>
+                        <p class="card-text">
+                            Postre francés de crema de vainilla caramelizada.
+                        </p>
+                        <a href="#contacto" class="btn btn-primary">Consultar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer-maison">
+        <div class="container">
+            <div class="row g-4">
+                <!-- NOSOTROS -->
+                <div class="col-12 col-md-4">
+                    <h4>Maison de Paris</h4>
+                    <p>
+                        Un restaurante dedicado a ofrecer
+                        la auténtica experiencia de la
+                        gastronomía francesa.
+                    </p>
+                </div>
+                <!-- CONTACTO -->
+                <div class="col-12 col-md-4" id="contacto">
+                    <h4>Contacto</h4>
+                    <p>Teléfono: +33 6 12 34 56 78</p>
+                    <p>Email: contact@maisond eparis.com</p>
+                    <p>Ubicación: París, Francia</p>
+                </div>
+                <!-- RESERVAS -->
+                <div class="col-12 col-md-4" id="reservas">
+                    <h4>Reservas</h4>
+                    <p>Reservá tu mesa y disfrutá de nuestros platos.</p>
+                    <a href="mailto:contact@maisond eparis.com"
+                    class="btn btn-outline-light">
+                        Realizar una reserva
+                    </a>
+                </div>
+            </div>
+            <hr>
+            <p class="footer-copy">
+                © 2026 Maison de Paris - Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
